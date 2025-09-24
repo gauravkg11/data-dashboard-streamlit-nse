@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/
+**/.streamlit/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs and artifacts
+*.log
+logs/
+results/*.csv
+PROJECT_REQUIREMENTS.md
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+pip-wheel-metadata/
+*.egg-info/
+
+
